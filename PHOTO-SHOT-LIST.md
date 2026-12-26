@@ -22,3 +22,5 @@ Save in images/ and replace the matching box with <img src="images/NAME.jpg" alt
 | counsellor.jpg | About | 600x750 | Counsellor portrait |
 | hod.jpg | About | 600x750 | Head of department portrait |
 | gate-signboard.jpg | Contact | 1200x700 | school gate and signboard |
+
+Demo images are now in images/. All photo slots are filled.
